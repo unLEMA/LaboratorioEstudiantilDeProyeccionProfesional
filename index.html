@@ -2442,11 +2442,235 @@ los principales desafíos que identifican en relación con las habilidades trans
             <h2 class="text-2xl font-black text-gray-900 mb-2">Informe #07: Expectativas Futuras y acompañamiento institucional</h2>
             <p class="text-gray-500 font-light text-sm">El equipo unLEMA se encuentra consolidando la información. Muy pronto estará disponible.</p>
         </div>
-        <div id="tab-content-8" class="tab-content hidden py-20 px-6 text-center max-w-xl mx-auto">
-            <div class="w-16 h-16 bg-red-50 text-red-600 rounded-full flex items-center justify-center mx-auto mb-4"><i data-lucide="check-square" class="w-8 h-8"></i></div>
-            <h2 class="text-2xl font-black text-gray-900 mb-2">Informe #08: Conclusiones y Rutas SAE</h2>
-            <p class="text-gray-500 font-light text-sm">El equipo unLEMA se encuentra consolidando la información. Muy pronto estará disponible.</p>
+
+
+<!-- INFORME 8-->
+        
+        <!-- ============================================================= -->
+<!-- INFORME 8 · Lo que más importa al egresar                      -->
+<!-- (reemplaza el bloque  <div id="tab-content-8" ...> ... </div>) -->
+<!-- ============================================================= -->
+<style>
+    /* Informe #08 */
+    .inf8-btn { transition: background-color .25s, border-color .25s, color .25s, box-shadow .25s; }
+    .inf8-fade { transition: opacity .25s ease; }
+    @media (prefers-reduced-motion: reduce) { .inf8-btn, .inf8-fade { transition: none; } }
+</style>
+
+<div id="tab-content-8" class="tab-content hidden py-12 px-4 sm:px-6 w-full max-w-5xl mx-auto font-sans">
+
+    <!-- ENCABEZADO -->
+    <div class="text-center mb-16 max-w-4xl mx-auto">
+        <span class="inline-block bg-gray-100 text-gray-600 text-xs font-bold px-4 py-1.5 rounded-full uppercase tracking-wider mb-4 border border-gray-200">Informe #08</span>
+        <h2 class="text-3xl md:text-4xl font-black text-gray-900 mb-6 leading-tight">Lo que más importa al egresar: Expectativas y prioridades de vida</h2>
+        <p class="text-gray-600 text-sm md:text-base leading-relaxed font-light text-justify">Este octavo y último informe del Laboratorio Estudiantil de Proyección Profesional (LEPP) analiza las expectativas futuras y la jerarquía de prioridades personales de 522 estudiantes de pregrado de la UNAL Sede Bogotá con un avance curricular igual o superior al 70 %. A partir de la evidencia sobre el cambio generacional en la transición a la vida adulta —donde el empleo ya no subordina al resto de dimensiones vitales—, el estudio explora cómo los estudiantes articulan su proyección profesional con la salud, el ocio, las relaciones y el propósito social, contrastando estos resultados según trayectoria elegida (trabajar, estudiar o emprender), género y facultad para fortalecer el Sistema de Acompañamiento Estudiantil (SAE).</p>
+    </div>
+
+
+    <!-- ============================================================= -->
+    <!-- SECCIÓN 1 · PRIORIDADES SEGÚN LA TRAYECTORIA                  -->
+    <!-- ============================================================= -->
+    <div class="flex items-center gap-3 mb-6 pb-3 border-b border-gray-200">
+        <span class="w-3 h-3 rounded-full bg-[#DF0832] shrink-0"></span>
+        <h3 class="text-xl font-bold text-[#c00022] italic uppercase tracking-wide">Prioridades vitales según la trayectoria post-egreso</h3>
+    </div>
+
+    <section id="inf8-tray" class="bg-white rounded-2xl shadow-xl overflow-hidden border border-gray-100 mb-16">
+        <div class="px-6 md:px-10 pt-8 pb-6 text-center md:text-left">
+            <span class="inline-block bg-[#fae6df] text-[#c00022] text-xs font-bold px-4 py-1.5 rounded-full uppercase tracking-wider mb-3">Seis dimensiones vitales · Top 1–2</span>
+            <p class="text-gray-600 text-sm leading-relaxed text-justify">El gráfico muestra el porcentaje de estudiantes que ubica cada dimensión vital entre sus dos primeras prioridades (Top 1–2). Cuanto más se aleja el punto del centro, más estudiantes la consideran prioritaria. Selecciona una trayectoria para ver cómo cambia el perfil. En las tres, la calidad de vida (salud) aparece en el primer lugar (en emprender, empatada con trabajo y carrera).</p>
         </div>
+
+        <div class="px-3 sm:px-6 md:px-10 pb-8 md:pb-10">
+
+            <!-- Selector de trayectoria -->
+            <div id="inf8-tray-sel" role="tablist" aria-label="Trayectoria post-egreso" class="grid grid-cols-3 gap-2 sm:gap-3 mb-5">
+                <button type="button" role="tab" data-k="laboral" class="inf8-btn">
+                    <i data-lucide="briefcase" class="w-5 h-5"></i>
+                    <span class="block text-xs sm:text-sm font-black leading-tight">Mercado laboral</span>
+                    <span class="block text-[10px] sm:text-xs font-semibold opacity-80">n = 332</span>
+                </button>
+                <button type="button" role="tab" data-k="estudios" class="inf8-btn">
+                    <i data-lucide="book-open" class="w-5 h-5"></i>
+                    <span class="block text-xs sm:text-sm font-black leading-tight">Seguir estudiando</span>
+                    <span class="block text-[10px] sm:text-xs font-semibold opacity-80">n = 164</span>
+                </button>
+                <button type="button" role="tab" data-k="emprender" class="inf8-btn">
+                    <i data-lucide="rocket" class="w-5 h-5"></i>
+                    <span class="block text-xs sm:text-sm font-black leading-tight">Emprender</span>
+                    <span class="block text-[10px] sm:text-xs font-semibold opacity-80">n = 26</span>
+                </button>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-[1.1fr_1fr] gap-5 items-start">
+                <!-- Gráfico de araña -->
+                <div class="min-w-0 rounded-2xl border border-[#f3c1a8] bg-[#fae6df]/30 p-2 sm:p-5">
+                    <div id="inf8-tray-radar" role="img" aria-label="Gráfico de araña con el porcentaje de estudiantes que ubica cada dimensión vital en el Top 1 y 2" class="relative w-full max-w-[460px] mx-auto aspect-square"></div>
+                    <div id="inf8-tray-leyenda" class="flex flex-wrap items-center justify-center gap-x-5 gap-y-1 mt-1 text-[11px] font-semibold text-gray-600"></div>
+                </div>
+
+                <!-- Orden de importancia -->
+                <div class="min-w-0 rounded-2xl border border-gray-200 bg-white p-4 sm:p-5">
+                    <h4 class="font-black text-[#000000] text-base leading-tight">Orden de importancia</h4>
+                    <p id="inf8-tray-sub" class="text-xs font-bold uppercase tracking-wider text-[#c00022] mt-1 mb-2"></p>
+                    <ol id="inf8-tray-lista" aria-live="polite"></ol>
+                    <p class="text-[10px] text-gray-400 mt-3 leading-snug">Top 1–2: % de estudiantes que ubica la dimensión entre sus dos primeras prioridades. Med.: mediana de la posición asignada (menor valor = mayor prioridad).</p>
+                </div>
+            </div>
+
+            <!-- Lectura y dato interesante -->
+            <div class="grid grid-cols-1 md:grid-cols-5 gap-4 mt-5">
+                <div class="md:col-span-3 min-w-0 bg-[#fae6df]/30 p-5 rounded-2xl border border-[#fae6df]">
+                    <p class="text-xs font-bold uppercase tracking-wider text-gray-500 mb-2">Lectura</p>
+                    <p id="inf8-tray-lectura" class="text-sm text-gray-700 leading-relaxed text-justify"></p>
+                </div>
+                <div class="md:col-span-2 min-w-0 bg-[#c00022] text-white p-5 rounded-2xl">
+                    <p class="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#fae6df] mb-2"><i data-lucide="lightbulb" class="w-4 h-4"></i> Dato interesante</p>
+                    <p id="inf8-tray-dato" class="text-sm leading-relaxed"></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ============================================================= -->
+    <!-- SECCIÓN 2 · PRIORIDADES SEGÚN EL GÉNERO                       -->
+    <!-- ============================================================= -->
+    <div class="flex items-center gap-3 mb-6 pb-3 border-b border-gray-200">
+        <span class="w-3 h-3 rounded-full bg-[#DF0832] shrink-0"></span>
+        <h3 class="text-xl font-bold text-[#c00022] italic uppercase tracking-wide">Prioridades vitales según el género</h3>
+    </div>
+
+    <section id="inf8-gen" class="bg-white rounded-2xl shadow-xl overflow-hidden border border-gray-100 mb-16">
+        <div class="px-6 md:px-10 pt-8 pb-6 text-center md:text-left">
+            <span class="inline-block bg-[#fae6df] text-[#c00022] text-xs font-bold px-4 py-1.5 rounded-full uppercase tracking-wider mb-3">Femenino · Masculino</span>
+            <p class="text-gray-600 text-sm leading-relaxed text-justify">Al separar los resultados por género, las prioridades se reordenan. Selecciona un género para ver su perfil: la silueta punteada del gráfico muestra al otro género como referencia, y en la lista se indica la diferencia en puntos porcentuales (pp).</p>
+        </div>
+
+        <div class="px-3 sm:px-6 md:px-10 pb-8 md:pb-10">
+
+            <!-- Selector de género (con pictograma) -->
+            <div id="inf8-gen-sel" role="tablist" aria-label="Género" class="grid grid-cols-2 gap-2 sm:gap-4 mb-5">
+                <button type="button" role="tab" data-k="f" class="inf8-btn">
+                    <svg viewBox="0 0 64 100" class="w-8 h-12 sm:w-10 sm:h-14 shrink-0" fill="currentColor" aria-hidden="true"><circle cx="32" cy="14" r="11"/><path d="M32 28c-7 0-12 4-13 11L8 70h14v26a4 4 0 0 0 4 4h2a2 2 0 0 0 2-2V74h4v24a2 2 0 0 0 2 2h2a4 4 0 0 0 4-4V70h14L45 39c-1-7-6-11-13-11z"/></svg>
+                    <span class="text-left">
+                        <span class="block text-sm sm:text-base font-black leading-tight">Femenino</span>
+                        <span class="block text-[11px] sm:text-xs font-semibold opacity-80">n = 233</span>
+                    </span>
+                </button>
+                <button type="button" role="tab" data-k="m" class="inf8-btn">
+                    <svg viewBox="0 0 64 100" class="w-8 h-12 sm:w-10 sm:h-14 shrink-0" fill="currentColor" aria-hidden="true"><circle cx="32" cy="14" r="11"/><path d="M18 30h28a8 8 0 0 1 8 8v28a4 4 0 0 1-8 0V46h-2v50a4 4 0 0 1-4 4h-2a2 2 0 0 1-2-2V68h-4v30a2 2 0 0 1-2 2h-2a4 4 0 0 1-4-4V46h-2v20a4 4 0 0 1-8 0V38a8 8 0 0 1 8-8z"/></svg>
+                    <span class="text-left">
+                        <span class="block text-sm sm:text-base font-black leading-tight">Masculino</span>
+                        <span class="block text-[11px] sm:text-xs font-semibold opacity-80">n = 277</span>
+                    </span>
+                </button>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-[1.1fr_1fr] gap-5 items-start">
+                <!-- Gráfico de araña -->
+                <div class="min-w-0 rounded-2xl border border-[#f3c1a8] bg-[#fae6df]/30 p-2 sm:p-5">
+                    <div id="inf8-gen-radar" role="img" aria-label="Gráfico de araña con el porcentaje de estudiantes que ubica cada dimensión vital en el Top 1 y 2, según el género" class="relative w-full max-w-[460px] mx-auto aspect-square"></div>
+                    <div id="inf8-gen-leyenda" class="flex flex-wrap items-center justify-center gap-x-5 gap-y-1 mt-1 text-[11px] font-semibold text-gray-600"></div>
+                </div>
+
+                <!-- Orden de importancia -->
+                <div class="min-w-0 rounded-2xl border border-gray-200 bg-white p-4 sm:p-5">
+                    <h4 class="font-black text-[#000000] text-base leading-tight">Orden de importancia</h4>
+                    <p id="inf8-gen-sub" class="text-xs font-bold uppercase tracking-wider text-[#c00022] mt-1 mb-2"></p>
+                    <ol id="inf8-gen-lista" aria-live="polite"></ol>
+                    <p class="text-[10px] text-gray-400 mt-3 leading-snug">Top 1–2: % de estudiantes que ubica la dimensión entre sus dos primeras prioridades. Med.: mediana de la posición asignada (menor valor = mayor prioridad). pp: diferencia frente al otro género.</p>
+                </div>
+            </div>
+
+            <!-- Lectura y dato interesante -->
+            <div class="grid grid-cols-1 md:grid-cols-5 gap-4 mt-5">
+                <div class="md:col-span-3 min-w-0 bg-[#fae6df]/30 p-5 rounded-2xl border border-[#fae6df]">
+                    <p class="flex items-center gap-3 text-xs font-bold uppercase tracking-wider text-gray-500 mb-2">
+                        <svg id="inf8-gen-fig" viewBox="0 0 64 100" class="w-5 h-8 shrink-0" fill="currentColor" aria-hidden="true"></svg>
+                        Lectura
+                    </p>
+                    <p id="inf8-gen-lectura" class="text-sm text-gray-700 leading-relaxed text-justify"></p>
+                </div>
+                <div class="md:col-span-2 min-w-0 bg-[#c00022] text-white p-5 rounded-2xl">
+                    <p class="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#fae6df] mb-2"><i data-lucide="lightbulb" class="w-4 h-4"></i> Dato interesante</p>
+                    <p id="inf8-gen-dato" class="text-sm leading-relaxed"></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+             <!-- Descarga de Informe #07 (Fondo a ancho completo) -->
+    <section class="relative left-1/2 -ml-[50vw] w-screen py-20 bg-gradient-to-b from-gray-50 to-[#fae6df]/40 border-t border-b border-gray-200 mt-16 mb-8">
+        
+        <!-- Contenedor interno centrado -->
+        <div class="max-w-6xl mx-auto px-6 flex flex-col md:flex-row justify-between items-start md:items-center gap-12">
+            
+            <!-- Columna Izquierda: Mensaje persuasivo y puntos clave -->
+            <div class="md:w-1/2">
+                <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#fae6df] text-[#9C0623] text-xs font-extrabold uppercase tracking-widest mb-4 border border-[#f3c1a8]">
+                    <i data-lucide="sparkles" class="w-3.5 h-3.5"></i> Documentación Oficial
+                </span>
+                
+                <h2 class="text-3xl md:text-4xl font-black mb-4 uppercase text-gray-900 leading-tight">
+                    Informes Completos
+                </h2>
+                
+                <p class="text-gray-600 mb-8 text-base leading-relaxed font-light">
+                    No te pierdas del análisis completo sobre los apoyos institucionales para los estudiantes próximos al egreso
+                </p>
+
+                <!-- Puntos destacados de lectura -->
+                <div class="space-y-3.5">
+                    <div class="flex items-center gap-3 text-sm text-gray-700 font-medium">
+                        <div class="w-6 h-6 rounded-full bg-[#9C0623]/10 text-[#9C0623] flex items-center justify-center flex-shrink-0">
+                            <i data-lucide="check" class="w-3.5 h-3.5 stroke-[3]"></i>
+                        </div>
+                        <span>Prioridades de vida</span>
+                    </div>
+                    <div class="flex items-center gap-3 text-sm text-gray-700 font-medium">
+                        <div class="w-6 h-6 rounded-full bg-[#9C0623]/10 text-[#9C0623] flex items-center justify-center flex-shrink-0">
+                            <i data-lucide="check" class="w-3.5 h-3.5 stroke-[3]"></i>
+                        </div>
+                        <span>Prioridades vitales por facultades y género</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Columna Derecha: Tarjeta de descarga premium -->
+            <div class="w-full md:w-5/12 bg-white p-8 rounded-3xl shadow-xl border-t-8 border-[#9C0623] relative group transition-all duration-300 hover:-translate-y-1.5 hover:shadow-2xl">
+                
+                <!-- Encabezado de la tarjeta -->
+                <div class="flex justify-between items-center mb-5 pb-4 border-b border-gray-100">
+                    <span class="text-xs font-bold text-gray-400 tracking-wider uppercase">DICIEMBRE 2026</span>
+                    <span class="inline-flex items-center gap-1.5 text-xs font-semibold px-2.5 py-1 rounded-md bg-gray-100 text-gray-600">
+                        <i data-lucide="file-text" class="w-3.5 h-3.5 text-[#9C0623]"></i> PDF
+                    </span>
+                </div>
+
+                <!-- Cuerpo de la tarjeta -->
+                <h4 class="font-black text-xl mb-3 text-gray-900 group-hover:text-[#9C0623] transition-colors leading-snug">
+                    Informe #08: Lo que más importa al egresar: Expectativas y prioridades de vida
+                </h4>
+                
+                <p class="text-sm text-gray-500 mb-8 leading-relaxed font-light">
+                    Análisis exhaustivo de las prioridades vitales para los estudiantes próximos a egresar y la caracterización de los datos recopilados.
+                </p>
+
+                <!-- Botón de descarga interactivo -->
+                <a href="img/Informe LEPP 8.pdf" target="_blank" class="w-full bg-[#9C0623] hover:bg-[#7A041B] text-white font-bold py-3.5 px-6 rounded-xl flex items-center justify-center gap-2.5 shadow-md hover:shadow-lg transition-all text-sm tracking-wide uppercase group/btn">
+                    <span>Descargar Informe PDF</span>
+                    <i data-lucide="download" class="w-4 h-4 transition-transform group-hover/btn:translate-y-0.5"></i>
+                </a>
+            </div>
+        </div>
+    </section>  
+
+</div>
+
+
+
+        
     </main>
 
     <!-- NAVEGACIÓN ENTRE INFORMES (se completa con JavaScript según el informe abierto) -->
@@ -4678,6 +4902,267 @@ try {
         render();
     } catch (e) { console.error('Galería Radio UNAL:', e); }
 })();
+
+/* ================================================================
+   INFORME #08 · Prioridades vitales (gráficos de araña)
+   Datos: Tabla 2 (trayectoria) y Tabla 3 (género).
+   v   = % de estudiantes que ubica la dimensión en el Top 1–2
+   med = mediana de la posición asignada (menor = más prioritaria)
+   ================================================================ */
+(function () {
+try {
+    var DIMS = ['Calidad de vida (Salud)', 'Trabajo y carrera', 'Impacto social', 'Tiempo social u ocio', 'Seguridad financiera', 'Entorno familiar'];
+
+    var TRAY = {
+        laboral: {
+            nombre: 'Mercado laboral', n: 332, color: '#F15A5A',
+            v:   [44.88, 36.75, 34.34, 28.92, 29.82, 23.19],
+            med: [3.0, 3.0, 4.0, 4.0, 3.0, 4.0],
+            lectura: 'La salud y la calidad de vida encabezan las prioridades de quienes planean trabajar: el <strong>44,88 %</strong> la ubica entre sus dos primeras posiciones, seguida de trabajo y carrera (36,75 %) e impacto social (34,34 %). La seguridad financiera (29,82 %) alcanza aquí su valor más alto entre las tres trayectorias.',
+            dato: 'Incluso entre quienes planean trabajar, <strong>trabajo y carrera</strong> (36,75 %) queda en segundo lugar, por detrás de la salud y la calidad de vida (44,88 %).'
+        },
+        estudios: {
+            nombre: 'Seguir estudiando', n: 164, color: '#F29B9B',
+            v:   [39.02, 36.59, 38.41, 34.15, 25.61, 27.44],
+            med: [4.0, 3.0, 3.5, 4.0, 4.0, 3.0],
+            lectura: 'Entre quienes planean seguir estudiando, la calidad de vida (<strong>39,02 %</strong>) lidera por escaso margen, seguida de cerca por el impacto social (38,41 %) y trabajo y carrera (36,59 %). Es la trayectoria con el perfil más parejo: la diferencia entre la primera y la cuarta dimensión es de menos de 5 puntos porcentuales.',
+            dato: 'Es la trayectoria que más valora el <strong>impacto social</strong> (38,41 %): supera en 4,07 pp a quienes planean trabajar y en 15,33 pp a quienes planean emprender.'
+        },
+        emprender: {
+            nombre: 'Emprender', n: 26, color: '#9D0A2C',
+            v:   [42.31, 42.31, 23.08, 34.62, 19.23, 38.46],
+            med: [3.5, 4.0, 4.0, 3.0, 4.0, 3.0],
+            lectura: 'Quienes proyectan emprender reparten su prioridad entre la salud y calidad de vida y el trabajo y carrera, ambas con <strong>42,31 %</strong>, y le dan un peso notable al entorno familiar (38,46 %). En contraste, la seguridad financiera (19,23 %) y el impacto social (23,08 %) quedan en los últimos lugares. Con solo 26 estudiantes, cada uno equivale a unos 3,8 pp: las cifras son indicativas.',
+            dato: 'El <strong>entorno familiar</strong> pesa 15,27 pp más entre quienes emprenden (38,46 %) que entre quienes planean trabajar (23,19 %).'
+        }
+    };
+
+    var GEN = {
+        f: {
+            nombre: 'Femenino', n: 233, color: '#ec4e53', tinte: '#fae6df',
+            v:   [50.21, 30.90, 30.90, 26.18, 32.19, 31.76],
+            med: [2.0, 4.0, 4.0, 4.0, 3.0, 3.0],
+            lectura: 'Para las mujeres, la calidad de vida (salud) es la prioridad más marcada: el <strong>50,21 %</strong> la ubica entre sus dos primeras posiciones y su mediana es de 2,0, la más prioritaria de toda la tabla. Les siguen la seguridad financiera (32,19 %) y el entorno familiar (31,76 %), mientras que el tiempo social y ocio (26,18 %) queda en último lugar.',
+            dato: 'Las mujeres superan a los hombres en tres dimensiones: <strong>calidad de vida</strong> (+13,39 pp), <strong>entorno familiar</strong> (+11,54 pp) y <strong>seguridad financiera</strong> (+6,92 pp). La brecha en calidad de vida es la mayor de las seis.'
+        },
+        m: {
+            nombre: 'Masculino', n: 277, color: '#c00022', tinte: '#f3c1a8',
+            v:   [36.82, 41.52, 38.63, 33.94, 25.27, 20.22],
+            med: [4.0, 3.0, 3.0, 4.0, 4.0, 4.0],
+            lectura: 'Entre los hombres, trabajo y carrera encabeza la lista (<strong>41,52 %</strong>), seguida del impacto social (38,63 %) y la calidad de vida (36,82 %). En contraste, el entorno familiar (20,22 %) y la seguridad financiera (25,27 %) ocupan los últimos lugares.',
+            dato: 'Los hombres superan a las mujeres en tres dimensiones: <strong>trabajo y carrera</strong> (+10,62 pp), <strong>impacto social</strong> (+7,73 pp) y <strong>tiempo social u ocio</strong> (+7,76 pp).'
+        }
+    };
+
+    var FIGURA = {
+        f: '<circle cx="32" cy="14" r="11"/><path d="M32 28c-7 0-12 4-13 11L8 70h14v26a4 4 0 0 0 4 4h2a2 2 0 0 0 2-2V74h4v24a2 2 0 0 0 2 2h2a4 4 0 0 0 4-4V70h14L45 39c-1-7-6-11-13-11z"/>',
+        m: '<circle cx="32" cy="14" r="11"/><path d="M18 30h28a8 8 0 0 1 8 8v28a4 4 0 0 1-8 0V46h-2v50a4 4 0 0 1-4 4h-2a2 2 0 0 1-2-2V68h-4v30a2 2 0 0 1-2 2h-2a4 4 0 0 1-4-4V46h-2v20a4 4 0 0 1-8 0V38a8 8 0 0 1 8-8z"/>'
+    };
+
+    /* ---------------- utilidades ---------------- */
+    var MAX = 60, R = 29, OFF = 3.6, ANILLOS = [15, 30, 45, 60];
+    var REDUCIR = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    function $(id) { return document.getElementById(id); }
+    function fmt(x, d) { return Number(x).toFixed(d).replace('.', ','); }
+    function ang(i) { return (-90 + 60 * i) * Math.PI / 180; }
+    function xy(i, v) { var r = v / MAX * R; return [50 + r * Math.cos(ang(i)), 50 + r * Math.sin(ang(i))]; }
+    function puntos(vals) { return vals.map(function (v, i) { var p = xy(i, v); return p[0].toFixed(2) + ',' + p[1].toFixed(2); }).join(' '); }
+    function maximo(v) { return Math.max.apply(null, v); }
+
+    /* ---------------- gráfico de araña ---------------- */
+    function crearRadar(raiz) {
+        var iguales = function (m) { return DIMS.map(function () { return m; }); };
+        var anillos = ANILLOS.map(function (m, k) {
+            var ult = k === ANILLOS.length - 1;
+            return '<polygon points="' + puntos(iguales(m)) + '" fill="' + (ult ? '#ffffff' : 'none') + '" stroke="#f3c1a8" stroke-width="1" ' + (ult ? '' : 'stroke-dasharray="3 3" ') + 'vector-effect="non-scaling-stroke"/>';
+        }).join('');
+        var ejes = DIMS.map(function (d, i) {
+            var p = xy(i, MAX);
+            return '<line x1="50" y1="50" x2="' + p[0].toFixed(2) + '" y2="' + p[1].toFixed(2) + '" stroke="#f3c1a8" stroke-width="1" vector-effect="non-scaling-stroke"/>';
+        }).join('');
+        var puntosSvg = DIMS.map(function (d, i) { return '<circle data-dot="' + i + '" cx="50" cy="50" r="1.5" stroke="#fff" stroke-width="0.6"/>'; }).join('');
+
+        var escala = ANILLOS.map(function (m) {
+            return '<span class="absolute text-[9px] leading-none text-gray-400 bg-white/80 px-0.5 rounded" style="left:50%;top:' + (50 - R * m / MAX) + '%;transform:translate(3px,-50%)">' + m + ' %</span>';
+        }).join('');
+
+        var etiquetas = DIMS.map(function (nombre, i) {
+            var a = ang(i), c = Math.cos(a), s = Math.sin(a);
+            var x = 50 + (R + OFF) * c, y = 50 + (R + OFF) * s, tx, ty, al, w;
+            if (c > 0.3)       { tx = '0';     ty = '-50%'; al = 'text-left';   w = '21.5%'; }
+            else if (c < -0.3) { tx = '-100%'; ty = '-50%'; al = 'text-right';  w = '21.5%'; }
+            else               { tx = '-50%';  ty = s < 0 ? '-100%' : '0'; al = 'text-center'; w = '56%'; }
+            return '<div class="absolute ' + al + '" style="left:' + x.toFixed(2) + '%;top:' + y.toFixed(2) + '%;width:' + w + ';transform:translate(' + tx + ',' + ty + ')">' +
+                     '<span class="block text-[10px] sm:text-xs font-bold text-gray-700 leading-tight">' + nombre + '</span>' +
+                     '<span data-pill="' + i + '" class="inline-block mt-1 px-1.5 py-0.5 rounded-full text-[10px] sm:text-[11px] font-black leading-none whitespace-nowrap bg-[#fae6df] text-[#9C0623]">–</span>' +
+                   '</div>';
+        }).join('');
+
+        raiz.innerHTML =
+            '<svg viewBox="0 0 100 100" class="absolute inset-0 w-full h-full overflow-visible" aria-hidden="true">' +
+                anillos + ejes +
+                '<polygon data-ghost points="' + puntos(iguales(0)) + '" fill="none" stroke-width="2" stroke-dasharray="5 4" vector-effect="non-scaling-stroke" stroke="#c00022" opacity="0"/>' +
+                '<polygon data-poly points="' + puntos(iguales(0)) + '" fill-opacity="0.28" stroke-width="2.5" stroke-linejoin="round" vector-effect="non-scaling-stroke" fill="#c00022" stroke="#c00022"/>' +
+                puntosSvg +
+            '</svg>' + escala + etiquetas;
+
+        var poly = raiz.querySelector('[data-poly]'), ghost = raiz.querySelector('[data-ghost]');
+        var dots = DIMS.map(function (d, i) { return raiz.querySelector('[data-dot="' + i + '"]'); });
+        var cur = iguales(0), gcur = iguales(0), raf = 0, listo = false, ultimo = null;
+
+        function dibujar() {
+            poly.setAttribute('points', puntos(cur));
+            ghost.setAttribute('points', puntos(gcur));
+            dots.forEach(function (c, i) { var p = xy(i, cur[i]); c.setAttribute('cx', p[0].toFixed(2)); c.setAttribute('cy', p[1].toFixed(2)); });
+        }
+        function animar() {
+            if (!ultimo) return;
+            var d0 = cur.slice(), g0 = gcur.slice(), t0 = null, dur = REDUCIR ? 0 : 700;
+            var nuevo = ultimo.v, gnuevo = ultimo.ghost || iguales(0);
+            cancelAnimationFrame(raf);
+            function paso(t) {
+                if (t0 === null) t0 = t;
+                var p = dur ? Math.min(1, (t - t0) / dur) : 1, e = 1 - Math.pow(1 - p, 3);
+                for (var i = 0; i < cur.length; i++) {
+                    cur[i] = d0[i] + (nuevo[i] - d0[i]) * e;
+                    gcur[i] = g0[i] + (gnuevo[i] - g0[i]) * e;
+                }
+                dibujar();
+                if (p < 1) raf = requestAnimationFrame(paso);
+            }
+            raf = requestAnimationFrame(paso);
+        }
+
+        return {
+            poner: function (serie, otra) {
+                ultimo = { v: serie.v, ghost: otra ? otra.v : null };
+                poly.setAttribute('fill', serie.color); poly.setAttribute('stroke', serie.color);
+                dots.forEach(function (c) { c.setAttribute('fill', serie.color); });
+                if (otra) { ghost.setAttribute('stroke', otra.color); ghost.setAttribute('opacity', '1'); } else { ghost.setAttribute('opacity', '0'); }
+                var tope = maximo(serie.v);
+                serie.v.forEach(function (v, i) {
+                    var pill = raiz.querySelector('[data-pill="' + i + '"]'), top = v === tope;
+                    pill.textContent = fmt(v, 2) + ' %';
+                    pill.style.background = top ? '#c00022' : '#fae6df';
+                    pill.style.color = top ? '#ffffff' : '#9C0623';
+                });
+                raiz.setAttribute('aria-label', 'Gráfico de araña de ' + serie.nombre + ': ' + DIMS.map(function (d, i) { return d + ' ' + fmt(serie.v[i], 2) + ' %'; }).join('; '));
+                if (listo) animar();
+            },
+            mostrar: function () { listo = true; animar(); }
+        };
+    }
+
+    /* ---------------- lista ordenada ---------------- */
+    function lista(el, serie, otra) {
+        var orden = serie.v.map(function (v, i) { return i; }).sort(function (a, b) { return serie.v[b] - serie.v[a] || a - b; });
+        var tope = maximo(serie.v);
+        el.innerHTML = orden.map(function (i, pos) {
+            var v = serie.v[i], top = v === tope, ancho = (v / MAX * 100).toFixed(1);
+            var dif = '';
+            if (otra) {
+                var d = v - otra.v[i];
+                dif = '<span class="text-[11px] font-bold whitespace-nowrap ' + (d > 0.005 ? 'text-[#c00022]' : 'text-gray-400') + '">' + (d > 0.005 ? '+' : d < -0.005 ? '−' : '') + fmt(Math.abs(d), 1) + ' pp</span>';
+            }
+            return '<li class="py-2.5 border-b border-[#fae6df] last:border-0">' +
+                     '<div class="flex items-center justify-between gap-2">' +
+                       '<span class="flex items-center gap-2 min-w-0">' +
+                         '<span class="w-5 h-5 shrink-0 rounded-full text-[10px] font-black flex items-center justify-center ' + (top ? 'bg-[#c00022] text-white' : 'bg-[#fae6df] text-[#c00022]') + '">' + (pos + 1) + '</span>' +
+                         '<span class="text-sm font-bold text-gray-800 leading-tight">' + DIMS[i] + '</span>' +
+                       '</span>' +
+                       '<span class="text-sm font-black text-[#000000] whitespace-nowrap">' + fmt(v, 2) + ' %</span>' +
+                     '</div>' +
+                     '<div class="flex items-center gap-3 mt-1.5">' +
+                       '<div class="flex-1 h-2 rounded-full bg-gray-100 overflow-hidden"><div data-w="' + ancho + '" class="h-full rounded-full" style="width:0;background:' + serie.color + ';transition:width .6s ease"></div></div>' +
+                       '<span class="text-[11px] font-semibold text-gray-500 whitespace-nowrap">Med. ' + fmt(serie.med[i], 1) + '</span>' + dif +
+                     '</div>' +
+                   '</li>';
+        }).join('');
+        requestAnimationFrame(function () { requestAnimationFrame(function () {
+            Array.prototype.forEach.call(el.querySelectorAll('[data-w]'), function (b) { b.style.width = b.getAttribute('data-w') + '%'; });
+        }); });
+    }
+
+    function leyenda(el, serie, otra) {
+        el.innerHTML = '<span class="flex items-center gap-2"><span class="w-3 h-3 rounded-full" style="background:' + serie.color + '"></span>' + serie.nombre + '</span>' +
+            (otra ? '<span class="flex items-center gap-2"><span class="w-3.5 h-3 rounded-sm border-2 border-dashed" style="border-color:' + otra.color + '"></span>' + otra.nombre + ' (referencia)</span>' : '');
+    }
+
+    /* ---------------- selectores ---------------- */
+    function teclado(cont, botones) {
+        cont.addEventListener('keydown', function (e) {
+            if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
+            var i = botones.indexOf(document.activeElement); if (i < 0) return;
+            var j = (i + (e.key === 'ArrowRight' ? 1 : -1) + botones.length) % botones.length;
+            botones[j].focus(); botones[j].click(); e.preventDefault();
+        });
+    }
+    function observar(el, fn) {
+        if ('IntersectionObserver' in window) {
+            var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { fn(); io.disconnect(); } }); }, { threshold: 0.25 });
+            io.observe(el);
+        } else { fn(); }
+    }
+
+    /* ===== Sección 1 · trayectoria ===== */
+    var rTray = $('inf8-tray-radar');
+    if (rTray) {
+        var radarT = crearRadar(rTray);
+        var selT = $('inf8-tray-sel'), btnT = Array.prototype.slice.call(selT.querySelectorAll('[data-k]'));
+        var BASE_T = 'inf8-btn flex flex-col items-center justify-center gap-1 text-center rounded-2xl border-2 px-2 py-3 sm:py-4 min-h-[84px] cursor-pointer ';
+        var ON_T = BASE_T + 'bg-[#c00022] border-[#c00022] text-white shadow-md';
+        var OFF_T = BASE_T + 'bg-white border-[#f3c1a8] text-gray-600 hover:bg-[#fae6df]/60';
+        function verTray(k) {
+            var s = TRAY[k];
+            btnT.forEach(function (b) { var on = b.getAttribute('data-k') === k; b.className = on ? ON_T : OFF_T; b.setAttribute('aria-selected', on ? 'true' : 'false'); b.tabIndex = on ? 0 : -1; });
+            radarT.poner(s, null);
+            lista($('inf8-tray-lista'), s, null);
+            leyenda($('inf8-tray-leyenda'), s, null);
+            $('inf8-tray-sub').textContent = s.nombre + ' · n = ' + s.n;
+            $('inf8-tray-lectura').innerHTML = s.lectura;
+            $('inf8-tray-dato').innerHTML = s.dato;
+        }
+        btnT.forEach(function (b) { b.addEventListener('click', function () { verTray(b.getAttribute('data-k')); }); });
+        teclado(selT, btnT);
+        verTray('laboral');
+        observar(rTray, function () { radarT.mostrar(); });
+    }
+
+    /* ===== Sección 2 · género ===== */
+    var rGen = $('inf8-gen-radar');
+    if (rGen) {
+        var radarG = crearRadar(rGen);
+        var selG = $('inf8-gen-sel'), btnG = Array.prototype.slice.call(selG.querySelectorAll('[data-k]'));
+        var BASE_G = 'inf8-btn flex items-center justify-center gap-3 sm:gap-4 rounded-2xl border-2 px-3 py-3 sm:px-5 cursor-pointer ';
+        function verGen(k) {
+            var s = GEN[k], o = GEN[k === 'f' ? 'm' : 'f'];
+            btnG.forEach(function (b) {
+                var kk = b.getAttribute('data-k'), on = kk === k, g = GEN[kk];
+                b.className = BASE_G + (on ? 'shadow-md' : 'bg-white hover:bg-[#fae6df]/40');
+                b.style.borderColor = on ? g.color : '#e5e7eb';
+                b.style.backgroundColor = on ? g.tinte : '';
+                b.style.color = on ? '#000000' : '#6b7280';
+                b.querySelector('svg').style.color = on ? g.color : '#d1d5db';
+                b.setAttribute('aria-selected', on ? 'true' : 'false'); b.tabIndex = on ? 0 : -1;
+            });
+            radarG.poner(s, o);
+            lista($('inf8-gen-lista'), s, o);
+            leyenda($('inf8-gen-leyenda'), s, o);
+            $('inf8-gen-sub').textContent = s.nombre + ' · n = ' + s.n;
+            $('inf8-gen-lectura').innerHTML = s.lectura;
+            $('inf8-gen-dato').innerHTML = s.dato;
+            var fig = $('inf8-gen-fig'); fig.innerHTML = FIGURA[k]; fig.style.color = s.color;
+        }
+        btnG.forEach(function (b) { b.addEventListener('click', function () { verGen(b.getAttribute('data-k')); }); });
+        teclado(selG, btnG);
+        verGen('f');
+        observar(rGen, function () { radarG.mostrar(); });
+    }
+
+    if (typeof lucide !== 'undefined') { lucide.createIcons(); }
+} catch (err) { console.error('Informe #08:', err); }
+})();
+
     
 </script>
 
